@@ -11,11 +11,11 @@ As a personal interest, JC is the initiator and organizer of the HIT Webinar ([h
 ## Highlighted Projects
 
 <details>
-<summary>Total Stars: 2798. Total Forks: 555. Refreshed by GitHub Actions on December 07, 2026.</summary>
+<summary>Total Stars: 2798. Total Forks: 555. Refreshed by GitHub Actions on December 15, 2026.</summary>
 
 ### Research
 
-* [MedMNIST/MedMNIST](https://github.com/MedMNIST/MedMNIST): [pip install medmnist] 18x Standardized Datasets for 2D and 3D Biomedical Image Classification ![stars: 1431](https://img.shields.io/github/stars/MedMNIST/MedMNIST) ![forks: 216](https://img.shields.io/github/forks/MedMNIST/MedMNIST)
+* [MedMNIST/MedMNIST](https://github.com/MedMNIST/MedMNIST): [pip install medmnist] 18x Standardized Datasets for 2D and 3D Biomedical Image Classification ![stars: 1432](https://img.shields.io/github/stars/MedMNIST/MedMNIST) ![forks: 216](https://img.shields.io/github/forks/MedMNIST/MedMNIST)
 * [HINTLab/PhysAssistBench](https://github.com/HINTLab/PhysAssistBench): [EMNLP'26 Findings] Are LLMs Ready to Assist Physicians? PhysAssistBench for Interactive Doctor-Patient-EHR Assistance ![stars: 3](https://img.shields.io/github/stars/HINTLab/PhysAssistBench) ![forks: 0](https://img.shields.io/github/forks/HINTLab/PhysAssistBench)
 * [HINTLab/PlaneCycle](https://github.com/HINTLab/PlaneCycle): [MICCAI'26] PlaneCycle: Training-Free 2D-to-3D Lifting of Foundation Models Without Adapters ![stars: 23](https://img.shields.io/github/stars/HINTLab/PlaneCycle) ![forks: 1](https://img.shields.io/github/forks/HINTLab/PlaneCycle)
 * [HINTLab/CowTalk](https://github.com/HINTLab/CowTalk): [MICCAI'26] Refining 3D Medical Segmentation with Verbal Instruction ![stars: 3](https://img.shields.io/github/stars/HINTLab/CowTalk) ![forks: 2](https://img.shields.io/github/forks/HINTLab/CowTalk)
@@ -33,7 +33,7 @@ As a personal interest, JC is the initiator and organizer of the HIT Webinar ([h
 * [HINTLab/FracNet](https://github.com/HINTLab/FracNet): [eBioMedicine'20] Deep-learning-assisted detection and segmentation of rib fractures from CT scans: Development and validation of FracNet ![stars: 60](https://img.shields.io/github/stars/HINTLab/FracNet) ![forks: 27](https://img.shields.io/github/forks/HINTLab/FracNet)
 * [HINTLab/SimTA](https://github.com/HINTLab/SimTA): [MICCAI'20] MIA-Prognosis: A Deep Learning Framework to Predict Therapy Response ![stars: 10](https://img.shields.io/github/stars/HINTLab/SimTA) ![forks: 2](https://img.shields.io/github/forks/HINTLab/SimTA)
 * [HINTLab/LeBA](https://github.com/HINTLab/LeBA): [NeurIPS'20] Learning Black-Box Attackers with Transferable Priors and Query Feedback ![stars: 35](https://img.shields.io/github/stars/HINTLab/LeBA) ![forks: 6](https://img.shields.io/github/forks/HINTLab/LeBA)
-* [duducheng/DenseSharp](https://github.com/duducheng/DenseSharp): [Cancer Research'18] 3D Deep Learning from CT Scans Predicts Tumor Invasiveness of Subcentimeter Pulmonary Adenocarcinomas ![stars: 117](https://img.shields.io/github/stars/duducheng/DenseSharp) ![forks: 48](https://img.shields.io/github/forks/duducheng/DenseSharp)
+* [duducheng/DenseSharp](https://github.com/duducheng/DenseSharp): [Cancer Research'18] 3D Deep Learning from CT Scans Predicts Tumor Invasiveness of Subcentimeter Pulmonary Adenocarcinomas ![stars: 116](https://img.shields.io/github/stars/duducheng/DenseSharp) ![forks: 48](https://img.shields.io/github/forks/duducheng/DenseSharp)
 
 ### Educational
 
